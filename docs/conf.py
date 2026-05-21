@@ -1,11 +1,13 @@
 # -*- coding: utf-8 -*-
 
-project = "Test Builds"
-
+# Default settings
+project = 'Test Builds'
 extensions = [
-    "sphinx_autorun",
+    'sphinx_autorun',
 ]
 
-latex_engine = "xelatex"
+latex_engine = 'xelatex'  # allow us to build Unicode chars
 
-html_theme = "sphinx_rtd_theme"
+
+# Include all your settings here
+html_theme = 'sphinx_rtd_theme'
