@@ -1,0 +1,19 @@
+[project]
+name = "test-builds"
+version = "0.1.0"
+description = "Experiments with Read the Docs' build system"
+authors = [
+    {name = "jennygug",email = "jennyguoyn2003@gmail.com"}
+]
+license = "MIT"
+requires-python = "^3.10"
+dependencies = [
+    "Sphinx (>=5.0.2,<6.0.0)",
+    "sphinx-autorun (>=1.1.1,<2.0.0)",
+    "sphinx-rtd-theme (>=2.0.0,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

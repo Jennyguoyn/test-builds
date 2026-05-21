@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page-wrapper">
+        <header class="page-header">
+            <div>
+                <h1>Task Manager</h1>
+                <p>Keep track of your work with a simple, responsive task list. Add new tasks, mark them completed, and remove items when you're done.</p>
+            </div>
+            <button id="theme-toggle" class="button button-secondary theme-toggle" type="button" aria-pressed="false">
+                Dark mode
+            </button>
+        </header>
+
+        <section class="task-card" aria-labelledby="task-form-heading">
+            <h2 id="task-form-heading">Add a new task</h2>
+            <form id="task-form">
+                <div class="field-group">
+                    <label for="task-input">Task title</label>
+                    <input id="task-input" name="task" type="text" placeholder="e.g. Review design notes" autocomplete="off" required>
+                    <p id="task-error" class="input-error" aria-live="assertive"></p>
+                </div>
+                <div class="field-group">
+                    <label for="task-desc">Details (optional)</label>
+                    <textarea id="task-desc" name="description" rows="3" placeholder="Add context, due date, or priority"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="button button-primary">Add Task</button>
+                    <button type="reset" class="button button-secondary">Clear</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="task-card" aria-labelledby="tasks-heading">
+            <div>
+                <h2 id="tasks-heading">Your tasks</h2>
+                <p class="task-meta">Tap the checkbox to mark a task complete, or use Delete to remove it.</p>
+            </div>
+            <div class="filter-group" role="group" aria-label="Task filter">
+                <button type="button" class="button filter-button active" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="button filter-button" data-filter="pending" aria-pressed="false">Pending</button>
+                <button type="button" class="button filter-button" data-filter="completed" aria-pressed="false">Completed</button>
+            </div>
+            <ul id="task-list" class="task-list" aria-live="polite" aria-relevant="additions removals"></ul>
+            <div id="empty-state" class="empty-state" role="status">No tasks yet. Add a task to get started.</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
